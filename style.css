@@ -1,0 +1,38 @@
+@font-face {font-family:Lora;src:url(fonts/Lora.ttf);font-display:swap}
+@font-face {font-family:Lora;src:url(fonts/Lora-Italic.ttf);font-style:italic;font-display:swap}
+* {box-sizing:border-box}
+body {margin:0;background:#0b0f14;color:#f1e5ca;font:17px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+a {color:inherit;text-underline-offset:4px}
+a:focus-visible {outline:3px solid #bfe3d6;outline-offset:4px}
+.sheet {width:min(800px,calc(100% - 32px));margin:32px auto;padding:clamp(20px,5vw,56px);background:#121922;border:1px solid #c9bfa844;border-radius:12px}
+h1,h2,h3 {font-family:Lora,Georgia,serif;line-height:1.25}
+h1 {font-size:clamp(2rem,6vw,3.4rem)}
+h2 {font-size:1.5rem;margin-top:2em}
+h3 {font-size:1.2rem}
+p,li {margin-bottom:1em}
+.meta {color:#c9bfa8}
+.topbar {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.lang {display:flex;flex-wrap:wrap;align-items:center}
+.lang a,.lang span,.brand a,footer a,.links a,.toc a {display:inline-flex;align-items:center;min-height:48px;padding:8px}
+.lang [aria-current] {background:#f1e5ca;color:#1d1710;font-weight:700;border-radius:24px}
+footer {width:min(800px,calc(100% - 32px));margin:24px auto 48px;color:#c9bfa8}
+.table-wrap {overflow:auto}
+table {border-collapse:collapse;width:100%}
+th,td {padding:8px;border-bottom:1px solid #c9bfa844;text-align:left}
+.note {padding:16px;border-left:3px solid #e0ae58;background:#0b0f14}
+.sheet a {display:inline-flex;align-items:center;min-height:48px;min-width:48px;max-width:100%;vertical-align:middle}
+/* Four-language navigation: aligned wrapping without separators. */
+.lang{gap:4px;border-radius:16px}
+.lang a{display:flex;align-items:center;justify-content:center;min-height:48px}
+.lang [aria-current]{font-weight:700;text-decoration:underline;text-underline-offset:5px}
+ .sheet a[href^="mailto:"]{display:inline;min-height:0;min-width:0;padding:12px 0;box-decoration-break:clone;-webkit-box-decoration-break:clone;overflow-wrap:anywhere}
+.sheet .lang a{display:flex;min-height:48px}
+/* Compact phone language switch: four columns only when the container fits. */
+@media(max-width:600px){
+.topbar{container-type:inline-size}
+.topbar .lang{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:100%;gap:4px}
+.topbar .lang a{padding-inline:2px;min-width:0;min-height:48px;overflow-wrap:anywhere;text-align:center}
+@container(min-width:21rem){
+.topbar .lang{grid-template-columns:repeat(4,auto)}
+}
+}

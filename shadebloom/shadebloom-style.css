@@ -1,0 +1,21 @@
+/* Loaded only by Shade Bloom; shared Wraithwick styles stay unchanged. */
+:root{--night:#0E0F14;--night2:#181922;--paper:#f4f0ff;--soft:#c6c1d6;--gold:#B9A5FF;--ghost:#B9A5FF;--ink:#0E0F14}
+.shadebloom{background:var(--night);color:var(--paper)}
+.shadebloom .lang [aria-current]{background:var(--gold);color:var(--ink)}
+.shadebloom a:focus-visible{outline-color:var(--gold)}
+.legal .sheet{background:var(--night2);border-color:#b9a5ff44}
+.legal .meta,.legal footer{color:var(--soft)}
+.game .top{position:relative;background:var(--night)}
+.game .top .mark{background:transparent;font-family:var(--sans);max-width:100%;overflow-wrap:anywhere}
+.bloom-hero{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(32px,6vw,96px);align-items:center;padding-block:clamp(36px,7vw,100px)}
+.bloom-hero>*{min-width:0}
+.bloom-hero h1{font-size:clamp(2.7rem,7vw,6.1rem);color:var(--gold);margin-top:18px;overflow-wrap:anywhere}
+.eyebrow{font-size:1rem;color:var(--soft)}
+.bloom-hero .phone{width:min(320px,100%)}
+.shadebloom .phone::before{background:radial-gradient(closest-side,#b9a5ff33,transparent)}
+.shadebloom .phone img{border-radius:28px}
+.shadebloom .phone{border-radius:38px}
+.game .how{padding-top:56px;padding-bottom:80px}
+.game .soon{padding-block:14px;line-height:1.4}
+@media(max-width:820px){.bloom-hero{grid-template-columns:1fr}.bloom-hero .phone{margin-top:18px}.game .top .mark{margin-left:0}
+}
